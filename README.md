@@ -20,8 +20,8 @@ A machine learning pipeline that classifies a customer's credit score category f
 
 | Model | Accuracy |
 |---|---|
-| Logistic Regression | — |
-| Decision Tree | — |
+| Logistic Regression | 0.53 |
+| Decision Tree | 70% |
 | **Random Forest (best)** | **77.4%** |
 
 *(Fill in the exact Logistic Regression / Decision Tree scores from your notebook's output before publishing, so all three are documented — Random Forest was the best performer.)*
